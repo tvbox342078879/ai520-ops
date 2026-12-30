@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "rev": 1,
+  "updated": "2026-12-31T00:00:00+08:00",
+  "owners": [
+    "7K2-9QD4-RX"
+  ],
+  "admins": [],
+  "revoked": [],
+  "policy": {
+    "updateEnabled": true,
+    "force": false,
+    "autoDownload": false,
+    "minVersion": 55,
+    "trialDays": 7,
+    "notice": "",
+    "noticeUrl": "",
+    "contact": "",
+    "inviteGoal": 5
+  },
+  "labels": {
+    "guest": "Guest",
+    "trial": "Trial",
+    "plus": "Plus",
+    "pro": "Pro",
+    "ultra": "Ultra",
+    "owner": "Owner"
+  },
+  "features": [
+    {
+      "key": "weather.now",
+      "group": "天气",
+      "label": "当前天气 / 24小时 / 7天"
+    },
+    {
+      "key": "weather.alert",
+      "group": "天气",
+      "label": "预警 / 雷达"
+    },
+    {
+      "key": "weather.sourceCompare",
+      "group": "天气",
+      "label": "多源数据对照"
+    },
+    {
+      "key": "agri.droughtToday",
+      "group": "农事",
+      "label": "旱情当日值"
+    },
+    {
+      "key": "agri.droughtTrend",
+      "group": "农事",
+      "label": "旱情趋势 / 常年对比"
+    },
+    {
+      "key": "agri.soilToday",
+      "group": "农事",
+      "label": "墒情当日值"
+    },
+    {
+      "key": "agri.soilTrend",
+      "group": "农事",
+      "label": "墒情走势"
+    },
+    {
+      "key": "agri.villageCompare",
+      "group": "农事",
+      "label": "村库对照",
+      "unit": "村"
+    },
+    {
+      "key": "geo.map",
+      "group": "工具",
+      "label": "地图 / 精确坐标"
+    },
+    {
+      "key": "export.data",
+      "group": "工具",
+      "label": "数据导出"
+    },
+    {
+      "key": "export.diag",
+      "group": "工具",
+      "label": "诊断包导出"
+    },
+    {
+      "key": "browser.web",
+      "group": "工具",
+      "label": "内置浏览器 / 书签"
+    },
+    {
+      "key": "console.center",
+      "group": "管理",
+      "label": "控制中心"
+    },
+    {
+      "key": "console.issue",
+      "group": "管理",
+      "label": "发码 / 台账 / 封禁"
+    }
+  ],
+  "matrix": {
+    "weather.now": [
+      "+",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "weather.alert": [
+      "+",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "weather.sourceCompare": [
+      "-",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "agri.droughtToday": [
+      "+",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "agri.droughtTrend": [
+      "-",
+      "+",
+      "-",
+      "+",
+      "+",
+      "+"
+    ],
+    "agri.soilToday": [
+      "+",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "agri.soilTrend": [
+      "-",
+      "+",
+      "-",
+      "+",
+      "+",
+      "+"
+    ],
+    "agri.villageCompare": [
+      "-",
+      "+",
+      "1",
+      "3",
+      "∞",
+      "∞"
+    ],
+    "geo.map": [
+      "-",
+      "+",
+      "-",
+      "+",
+      "+",
+      "+"
+    ],
+    "export.data": [
+      "-",
+      "+",
+      "-",
+      "3次/天",
+      "∞",
+      "∞"
+    ],
+    "export.diag": [
+      "+",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "browser.web": [
+      "-",
+      "+",
+      "+",
+      "+",
+      "+",
+      "+"
+    ],
+    "console.center": [
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "+"
+    ],
+    "console.issue": [
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "+"
+    ]
+  },
+  "licenses": [],
+  "batches": [],
+  "referrals": {}
+}
