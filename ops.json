@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 7,
+  "rev": 8,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [],
   "admins": [],
@@ -35,7 +35,7 @@
       },
       {
         "name": "UC 网盘",
-        "url": "https://drive.uc.cn/s/695fd877cf4b4?public=1",
+        "url": "https://drive.uc.cn/s/79883ebf6a364?public=1",
         "code": ""
       },
       {
