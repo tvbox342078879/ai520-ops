@@ -1,22 +1,7 @@
 {
   "schema": 1,
-  "rev": 1,
-  "note": "上传到 tvbox342078879/ai520-ops 仓根为 rules.json 即可下发；rev 每次 +1，客户端按 rev 取大。此文件是示例，勿直接改内置默认值。",
-  "rules": [
-    {
-      "id": "weather.now.temp",
-      "group": "天气取数",
-      "name": "实时气温",
-      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=temperature_2m",
-      "path": "current.temperature_2m",
-      "unit": "℃",
-      "scale": 1.0,
-      "offset": 0.0,
-      "min": -60,
-      "max": 60,
-      "timeoutMs": 4000,
-      "fallback": "weather.now.temp.gfs",
-      "enabled": true
-    }
-  ]
+  "rev": 0,
+  "deprecated": true,
+  "note": "已收编：取数规则唯一数据源为 ops.json 的 rules 段（跟随 ops.rev 单调递增）。本文件不再承载规则数据，客户端 RULECFG 整改后也不读取本文件——保留此指针仅为消除第二通道、防止两处真源打架。删改规则请直接改 ops.json:rules。",
+  "pointer": "ops.json#rules"
 }
