@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 15,
+  "rev": 16,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [],
   "admins": [],
@@ -15,19 +15,19 @@
     "noticeUrl": "",
     "contact": "",
     "inviteGoal": 5,
-    "graceHours": 0.01,
-    "hard": true
+    "graceHours": 0,
+    "hard": false
   },
   "update": {
     "url": "https://aka.doubaocdn.com/s/r0mS6lHBKX",
     "urls": [
       "https://aka.doubaocdn.com/s/r0mS6lHBKX"
     ],
-    "sha256": "b8ad1cb4778197bb0a505129e1ca185acb5b1153a4c8bac17d90e5b54809cfd9",
+    "sha256": "a8ad1cb4778197bb0a505129e1ca185acb5b1153a4c8bac17d90e5b54809cfd9",
     "versionCode": 72,
     "versionName": "0.6.27",
     "packageName": "",
-    "note": "UL-SM-08 造态：hard=true，3 次 VERIFY_SHA 失败也不得给宽限（储存中的旧宽限应被作废）"
+    "note": "UL-SM-04 造态：sha256 真值 + hard=false + graceHours=0，应下载校验安装成功升到 72"
   },
   "labels": {
     "guest": "Guest",
