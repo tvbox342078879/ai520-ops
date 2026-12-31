@@ -1,8 +1,10 @@
 {
   "schema": 1,
-  "rev": 16,
+  "rev": 17,
   "updated": "2026-12-31T22:35:00+08:00",
-  "owners": [],
+  "owners": [
+    "NJV-B1YY-CRH"
+  ],
   "admins": [],
   "revoked": [],
   "policy": {
@@ -27,7 +29,29 @@
     "versionCode": 72,
     "versionName": "0.6.27",
     "packageName": "",
-    "note": "UL-SM-04 造态：sha256 真值 + hard=false + graceHours=0，应下载校验安装成功升到 72"
+    "note": "rev17：恢复 owners=NJV-B1YY-CRH（测毕）+ 补回 rev11 起丢失的 update.panLinks 四条",
+    "panLinks": [
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1gKjd2FgIIY-yKSOI0Aa-rg",
+        "code": "love"
+      },
+      {
+        "name": "UC 网盘",
+        "url": "https://drive.uc.cn/s/79883ebf6a364?public=1",
+        "code": ""
+      },
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/ce99f52e418f",
+        "code": ""
+      },
+      {
+        "name": "迅雷网盘",
+        "url": "https://pan.xunlei.com/x/VPABnhjBe8vvuaseUVrjXkoKA1?pwd=ne5u",
+        "code": "ne5u"
+      }
+    ]
   },
   "labels": {
     "guest": "Guest",
