@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 10,
+  "rev": 11,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [],
   "admins": [],
@@ -19,36 +19,15 @@
     "hard": false
   },
   "update": {
-    "url": "https://aka.doubaocdn.com/s/Q2UeJO8oFe",
+    "url": "https://aka.doubaocdn.com/s/ktyg4gXdGK",
     "urls": [
-      "https://aka.doubaocdn.com/s/Q2UeJO8oFe"
+      "https://aka.doubaocdn.com/s/ktyg4gXdGK"
     ],
-    "sha256": "d340da8dfe0b5446d2449904391b32820c5c7ec2000c9828ac1a6ebb0d09f88c",
+    "sha256": "efbaff204ee593d24a68e4836343a8f4117006bce3583f81835eb78326a8ab72",
     "versionCode": 71,
     "versionName": "0.6.26",
     "packageName": "",
-    "panLinks": [
-      {
-        "name": "百度网盘",
-        "url": "https://pan.baidu.com/s/1gKjd2FgIIY-yKSOI0Aa-rg",
-        "code": "love"
-      },
-      {
-        "name": "UC 网盘",
-        "url": "https://drive.uc.cn/s/79883ebf6a364?public=1",
-        "code": ""
-      },
-      {
-        "name": "夸克网盘",
-        "url": "https://pan.quark.cn/s/ce99f52e418f",
-        "code": ""
-      },
-      {
-        "name": "迅雷网盘",
-        "url": "https://pan.xunlei.com/x/VPABnhjBe8vvuaseUVrjXkoKA1?pwd=ne5u",
-        "code": "ne5u"
-      }
-    ]
+    "note": "UL-SM-03 造态：sha256 首位 5→e 故意写错，包本身是 test-pro-0.6.26-71.apk（真值 5fbaff20…）"
   },
   "labels": {
     "guest": "Guest",
