@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "rev": 2,
-  "updated": "2026-12-30T23:51:27+08:00",
+  "rev": 3,
+  "updated": "2026-12-31T13:18:10+08:00",
   "owners": [
     "NJV-B1YY-CRH"
   ],
@@ -215,5 +215,92 @@
   },
   "licenses": [],
   "batches": [],
-  "referrals": {}
+  "referrals": {},
+  "rules": [
+    {
+      "id": "weather.forecast",
+      "group": "天气取数",
+      "name": "逐小时预报接口（主链路）",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&hourly=wind_speed_10m,wind_gusts_10m,precipitation,relative_humidity_2m,temperature_2m,surface_pressure,sunshine_duration,precipitation_probability,apparent_temperature,weather_code,is_day&current=temperature_2m,relative_humidity_2m,wind_speed_10m&timezone=Asia%2FShanghai&forecast_days=7&wind_speed_unit=ms{model}",
+      "path": "hourly.temperature_2m[0]",
+      "unit": "℃",
+      "scale": 1.0,
+      "offset": 0.0,
+      "min": -60,
+      "max": 60,
+      "timeoutMs": 8000,
+      "enabled": true
+    },
+    {
+      "id": "weather.now.temp",
+      "group": "天气取数",
+      "name": "实时气温",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=temperature_2m",
+      "path": "current.temperature_2m",
+      "unit": "℃",
+      "scale": 1.0,
+      "offset": 0.0,
+      "min": -60,
+      "max": 60,
+      "timeoutMs": 4000,
+      "fallback": "weather.now.temp.gfs",
+      "enabled": true
+    },
+    {
+      "id": "weather.now.temp.gfs",
+      "group": "天气取数",
+      "name": "实时气温 · 备用模型",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=temperature_2m&models=gfs_seamless",
+      "path": "current.temperature_2m",
+      "unit": "℃",
+      "scale": 1.0,
+      "offset": 0.0,
+      "min": -60,
+      "max": 60,
+      "timeoutMs": 4000,
+      "enabled": true
+    },
+    {
+      "id": "weather.now.wind",
+      "group": "天气取数",
+      "name": "实时风速",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=wind_speed_10m",
+      "path": "current.wind_speed_10m",
+      "unit": "km/h",
+      "scale": 1.0,
+      "offset": 0.0,
+      "min": 0,
+      "max": 250,
+      "timeoutMs": 4000,
+      "enabled": true
+    },
+    {
+      "id": "weather.now.humidity",
+      "group": "天气取数",
+      "name": "实时湿度",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=relative_humidity_2m",
+      "path": "current.relative_humidity_2m",
+      "unit": "%",
+      "scale": 1.0,
+      "offset": 0.0,
+      "min": 0,
+      "max": 100,
+      "timeoutMs": 4000,
+      "enabled": true
+    },
+    {
+      "id": "geo.elevation",
+      "group": "地理与位置",
+      "name": "取点海拔",
+      "url": "https://api.open-meteo.com/v1/elevation?latitude={lat}&longitude={lon}",
+      "path": "elevation[0]",
+      "unit": "m",
+      "scale": 1.0,
+      "offset": 0.0,
+      "min": -500,
+      "max": 9000,
+      "timeoutMs": 4000,
+      "enabled": true
+    }
+  ]
 }
