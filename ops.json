@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 6,
+  "rev": 7,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [],
   "admins": [],
@@ -26,7 +26,24 @@
     "sha256": "d340da8dfe0b5446d2449904391b32820c5c7ec2000c9828ac1a6ebb0d09f88c",
     "versionCode": 71,
     "versionName": "0.6.26",
-    "packageName": ""
+    "packageName": "",
+    "panLinks": [
+      {
+        "name": "百度网盘",
+        "url": "https://pan.baidu.com/s/1a-Y_lQT3SIxkLE-NBDzWUg",
+        "code": "love"
+      },
+      {
+        "name": "UC 网盘",
+        "url": "https://drive.uc.cn/s/695fd877cf4b4?public=1",
+        "code": ""
+      },
+      {
+        "name": "夸克网盘",
+        "url": "https://pan.quark.cn/s/0c1f576e7e14",
+        "code": ""
+      }
+    ]
   },
   "labels": {
     "guest": "Guest",
