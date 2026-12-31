@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 17,
+  "rev": 18,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [
     "NJV-B1YY-CRH"
@@ -9,7 +9,7 @@
   "revoked": [],
   "policy": {
     "updateEnabled": true,
-    "force": true,
+    "force": false,
     "autoDownload": false,
     "minVersion": 72,
     "trialDays": 7,
@@ -29,7 +29,7 @@
     "versionCode": 72,
     "versionName": "0.6.27",
     "packageName": "",
-    "note": "rev17：恢复 owners=NJV-B1YY-CRH（测毕）+ 补回 rev11 起丢失的 update.panLinks 四条",
+    "note": "rev18：关强制更新（force=false），minVersion 保留 72 作门槛记录；更新提醒改用「我的→检查更新」面板常驻",
     "panLinks": [
       {
         "name": "百度网盘",
