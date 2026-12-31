@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 13,
+  "rev": 14,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [],
   "admins": [],
@@ -15,7 +15,7 @@
     "noticeUrl": "",
     "contact": "",
     "inviteGoal": 5,
-    "graceHours": 0,
+    "graceHours": 0.01,
     "hard": false
   },
   "update": {
@@ -27,7 +27,7 @@
     "versionCode": 72,
     "versionName": "0.6.27",
     "packageName": "",
-    "note": "UL-SM-03 造态（可连续重试版）：目标 pro-0.6.27-72（真值 a8ad1cb4…），sha256 首位 a→b 故意写错；minVersion=72 让本机 71 撞墙；graceHours=0 让失败不亮「先用旧版」，墙页留住以便多次重试"
+    "note": "UL-SM-07 造态：graceHours=0.01(36秒) + sha256 仍错一位，3 次 VERIFY_SHA 失败后给 36 秒宽限，过期后应重新锁死"
   },
   "labels": {
     "guest": "Guest",
