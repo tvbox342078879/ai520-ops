@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "rev": 14,
+  "rev": 15,
   "updated": "2026-12-31T22:35:00+08:00",
   "owners": [],
   "admins": [],
@@ -16,7 +16,7 @@
     "contact": "",
     "inviteGoal": 5,
     "graceHours": 0.01,
-    "hard": false
+    "hard": true
   },
   "update": {
     "url": "https://aka.doubaocdn.com/s/r0mS6lHBKX",
@@ -27,7 +27,7 @@
     "versionCode": 72,
     "versionName": "0.6.27",
     "packageName": "",
-    "note": "UL-SM-07 造态：graceHours=0.01(36秒) + sha256 仍错一位，3 次 VERIFY_SHA 失败后给 36 秒宽限，过期后应重新锁死"
+    "note": "UL-SM-08 造态：hard=true，3 次 VERIFY_SHA 失败也不得给宽限（储存中的旧宽限应被作废）"
   },
   "labels": {
     "guest": "Guest",
