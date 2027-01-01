@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "rev": 19,
-  "updated": "2027-01-01T15:52:00+08:00",
+  "rev": 20,
+  "updated": "2027-01-01T16:00:00+08:00",
   "owners": [
     "NJV-B1YY-CRH"
   ],
@@ -336,7 +336,14 @@
       "+"
     ]
   },
-  "licenses": [],
+  "licenses": [
+    {
+      "code": "AI520-NJV-B1YY-CRH",
+      "device": "NJV-B1YY-CRH",
+      "role": "owner",
+      "exp": ""
+    }
+  ],
   "batches": [],
   "referrals": {}
 }
