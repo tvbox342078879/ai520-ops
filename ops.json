@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "rev": 18,
-  "updated": "2026-12-31T22:35:00+08:00",
+  "rev": 19,
+  "updated": "2027-01-01T15:52:00+08:00",
   "owners": [
     "NJV-B1YY-CRH"
   ],
@@ -15,7 +15,8 @@
     "trialDays": 7,
     "notice": "",
     "noticeUrl": "",
-    "contact": "",
+    "contact": "QQ群 1130862276",
+    "contactUrl": "https://qun.qq.com/join.html?gc=1130862276",
     "inviteGoal": 5,
     "graceHours": 0,
     "hard": false
