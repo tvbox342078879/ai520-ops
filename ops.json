@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "rev": 20,
-  "updated": "2027-01-01T16:00:00+08:00",
+  "rev": 21,
+  "updated": "2027-01-02T12:33:08+08:00",
   "owners": [
     "NJV-B1YY-CRH"
   ],
@@ -13,7 +13,7 @@
     "autoDownload": false,
     "minVersion": 72,
     "trialDays": 7,
-    "notice": "",
+    "notice": "HD-SM-01 造态中（export.diag guest/owner 置 -），验完即回滚 rev22",
     "noticeUrl": "",
     "contact": "QQ群 1130862276",
     "contactUrl": "https://qun.qq.com/join.html?gc=1130862276",
@@ -304,12 +304,12 @@
       "∞"
     ],
     "export.diag": [
+      "-",
       "+",
       "+",
       "+",
       "+",
-      "+",
-      "+"
+      "-"
     ],
     "browser.web": [
       "-",
